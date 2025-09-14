@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1200">
+    <title>Личный кабинет — BANILLA</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="./assets/bread.png">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-row">
+            <div class="logo">
+                <a href="./index.html">BANILLA</a>
+            </div>
+            <nav class="main-nav">
+                <a href="index.html">Главная</a>
+                <a href="#orders">Мои заказы</a>
+                <a href="#profile">Профиль</a>
+                <a href="#settings">Настройки</a>
+            </nav>
+            <div class="actions">
+                <a href="index.html" class="btn btn-secondary">Выйти</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="dashboard-container">
+        <div class="dashboard-header">
+            <h1>Добро пожаловать, Иван!</h1>
+            <p class="mutedd">Управляйте своими заказами и личными данными.</p>
+        </div>
+
+        <section id="orders" class="dashboard-section orders-grid">
+            <h2>Ваши заказы</h2>
+            <div class="orders-list">
+                <article class="order-card">
+                    <div class="order-header">
+                        <span class="order-id">Заказ № A12345</span>
+                        <span class="order-status completed">Выполнен</span>
+                    </div>
+                    <ul class="order-items">
+                        <li>Слоёное тесто x 2</li>
+                        <li>Тесто для пиццы x 1</li>
+                    </ul>
+                    <div class="order-footer">
+                        <span class="order-total">Итого: $17.00</span>
+                    </div>
+                </article>
+
+                <article class="order-card">
+                    <div class="order-header">
+                        <span class="order-id">Заказ № B67890</span>
+                        <span class="order-status pending">В обработке</span>
+                    </div>
+                    <ul class="order-items">
+                        <li>Тесто для бриоши x 3</li>
+                    </ul>
+                    <div class="order-footer">
+                        <span class="order-total">Итого: $21.00</span>
+                    </div>
+                </article>
+            </div>
+            <p class="no-orders-message" style="display: none;">Пока заказов нет. Перейдите в <a href="index.html#products">каталог</a>, чтобы оформить покупку.</p>
+        </section>
+
+        <section id="profile" class="dashboard-section">
+            <h2>Профиль</h2>
+            <div class="profile-card">
+                <div class="profile-info">
+                    <p><strong>Имя:</strong> Иван Иванов</p>
+                    <p><strong>Email:</strong> ivan@example.com</p>
+                    <p><strong>Телефон:</strong> +7 (777) 123-45-67</p>
+                </div>
+                <button class="btn btn-outline">Редактировать</button>
+            </div>
+        </section>
+
+        <section id="settings" class="dashboard-section">
+            <h2>Настройки</h2>
+            <div class="settings-actions">
+                <button class="btn btn-outline">Изменить пароль</button>
+                <button class="btn btn-outline">Управление подпиской</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <div class="logo logo-footer">BANILLA</div>
+                <p>Handmade-inspired dough. Delivered fresh.</p>
+                <p class="muted">© 2025 BANILLA. All rights reserved.</p>
+            </div>
+
+            <div>
+                <h4>Контакты</h4>
+                <p>Email: hello@banilla.example</p>
+                <p>Phone: +1 (555) 123-4567</p>
+            </div>
+
+            <div>
+                <h4>Follow</h4>
+                <p class="muted">Instagram · Facebook · TikTok</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
